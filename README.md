@@ -10,7 +10,9 @@ There are two parts:
 
 This week's problems: `longest-streak` and `crew-checkins` (week 2026-W51). Your copy keeps these problems even if this template changes later.
 
-## Before the interview (about 10 minutes)
+## Before the call (about 10 minutes, on the day of your interview)
+
+Please do this as soon as you get this link, and at least 30 minutes before the call. If you get stuck, don't worry: we'll finish setup together at the start of the call.
 
 1. Click **Use this template** > **Create a new repository**. Create it under your own GitHub account and make it **public**.
 2. Clone your new repository and open it in the editor you normally use.
@@ -29,9 +31,9 @@ This week's problems: `longest-streak` and `crew-checkins` (week 2026-W51). Your
    ```
 
    You should see **1 passed** and some **failed** tests. That means your setup works. The failing tests are the problems you'll solve in the interview.
-5. Reply to the interview email with the link to your repository.
+5. Reply to the interview email with the link to your repository before the call.
 
-Please don't start solving the problem before the interview. We're interested in how you approach it, not in a finished answer.
+Please don't start solving the problems before the call. We're interested in how you approach it, not in a finished answer.
 
 ## During the interview
 

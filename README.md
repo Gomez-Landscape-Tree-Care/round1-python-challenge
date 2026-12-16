@@ -10,13 +10,14 @@ There are two parts:
 
 This week's problems: `longest-streak` and `crew-checkins` (week 2026-W51). Your copy keeps these problems even if this template changes later.
 
-## Before the call (about 10 minutes, on the day of your interview)
+## Setup (at the start of the call, about 5 minutes)
 
-Please do this as soon as you get this link, and at least 30 minutes before the call. If you get stuck, don't worry: we'll finish setup together at the start of the call.
+Your interviewer will share this link during the call, and you'll set up while sharing your screen.
+You'll need a GitHub account, git, and Python 3.10 or newer.
 
 1. Click **Use this template** > **Create a new repository**. Create it under your own GitHub account and make it **public**.
 2. Clone your new repository and open it in the editor you normally use.
-3. Make sure you have Python 3.10 or newer, then set up a virtual environment:
+3. Set up a virtual environment:
 
    ```bash
    python -m venv .venv
@@ -30,10 +31,7 @@ Please do this as soon as you get this link, and at least 30 minutes before the 
    pytest
    ```
 
-   You should see **1 passed** and some **failed** tests. That means your setup works. The failing tests are the problems you'll solve in the interview.
-5. Reply to the interview email with the link to your repository before the call.
-
-Please don't start solving the problems before the call. We're interested in how you approach it, not in a finished answer.
+   You should see **1 passed** and some **failed** tests. That means your setup works. The failing tests are the problems you'll solve next.
 
 ## During the interview
 

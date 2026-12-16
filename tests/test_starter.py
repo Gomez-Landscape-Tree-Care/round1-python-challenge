@@ -7,5 +7,5 @@ def test_environment_ready():
 
 
 def test_sample_output():
-    """Fails until the challenge is solved. That's expected before the interview."""
+    """Fails until the challenge is solved. That's expected until you solve it."""
     assert current_location(EVENTS) == {'CREW-1': '88 Maple Dr', 'CREW-2': '40 Elm Ave'}

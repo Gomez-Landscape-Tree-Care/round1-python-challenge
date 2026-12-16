@@ -10,5 +10,5 @@ EXAMPLES = [
 
 @pytest.mark.parametrize("args, expected", EXAMPLES)
 def test_warmup_examples(args, expected):
-    """Fails until the warm-up is solved. That's expected before the interview."""
+    """Fails until the warm-up is solved. That's expected until you solve it."""
     assert longest_streak(*args) == expected
